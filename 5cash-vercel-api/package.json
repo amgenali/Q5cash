@@ -1,0 +1,13 @@
+{
+  "name": "5cash-vercel-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node api/health.js"
+  },
+  "dependencies": {
+    "stripe": "^14.19.0",
+    "raw-body": "^2.5.2",
+    "mongoose": "^8.6.1"
+  }
+}
